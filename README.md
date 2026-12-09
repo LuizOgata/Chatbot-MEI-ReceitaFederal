@@ -7,7 +7,6 @@
 </div>
 
 ---
-
 ##  Sobre o projeto
 
 Este projeto é um chatbot que usa **RAG (Retrieval-Augmented Generation)** para responder perguntas sobre **MEI (Microempreendedor Individual)**, **IRPF** e **Dirf**. Em vez de inventar respostas, o modelo consulta apenas os PDFs oficiais de perguntas e respostas carregados no sistema e mostra, em cada resposta, de qual arquivo e página a informação veio.
