@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💼 Chatbot MEI / Receita Federal
+# Chatbot MEI / Receita Federal
 
 **Assistente virtual com IA que responde dúvidas sobre MEI e Receita Federal com base em documentos oficiais.**
 
@@ -12,17 +12,17 @@
 
 Este projeto é um chatbot que usa **RAG (Retrieval-Augmented Generation)** para responder perguntas sobre **MEI (Microempreendedor Individual)**, **IRPF** e **Dirf**. Em vez de inventar respostas, o modelo consulta apenas os PDFs oficiais de perguntas e respostas carregados no sistema e mostra, em cada resposta, de qual arquivo e página a informação veio.
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-- 💬 Chat com interface web moderna
-- 💡 Sugestões de perguntas com um clique
-- 🧠 Memória curta da conversa para perguntas de acompanhamento
-- 📚 Exibição das fontes (arquivo e página) em cada resposta
-- 🗂️ Barra lateral com os documentos da base e links dos portais oficiais
-- 🔄 Botão para iniciar uma nova conversa
-- 🛡️ Respostas restritas ao conteúdo dos documentos, com indicação do portal oficial quando a informação não é encontrada
+-  Chat com interface web moderna
+-  Sugestões de perguntas com um clique
+-  Memória curta da conversa para perguntas de acompanhamento
+-  Exibição das fontes (arquivo e página) em cada resposta
+-  Barra lateral com os documentos da base e links dos portais oficiais
+-  Botão para iniciar uma nova conversa
+-  Respostas restritas ao conteúdo dos documentos, com indicação do portal oficial quando a informação não é encontrada
 
-## 🧱 Tecnologias
+##  Tecnologias
 
 | Componente | Tecnologia |
 |---|---|
@@ -33,7 +33,7 @@ Este projeto é um chatbot que usa **RAG (Retrieval-Augmented Generation)** para
 | Embeddings | `sentence-transformers/all-MiniLM-L6-v2` |
 | Modelo de linguagem | `openai/gpt-oss-120b` via [Groq](https://groq.com) |
 
-## ⚙️ Como funciona
+##  Como funciona
 
 ```
 PDFs ──► divisão em trechos ──► embeddings ──► Chroma
@@ -67,7 +67,7 @@ Os PDFs ficam na mesma pasta do `app.py`:
 
 Para alterar a lista, edite `arquivos_pdf` dentro da função `iniciar_rag()` em `app.py`.
 
-## 🚀 Como executar localmente
+##  Como executar localmente
 
 **Pré-requisitos:** Python 3.11+ e uma chave de API gratuita da [Groq](https://console.groq.com).
 
@@ -90,7 +90,7 @@ Crie um arquivo `.env` na raiz do projeto:
 GROQ_API_KEY=gsk_sua_chave_aqui
 ```
 
-> ⚠️ Nunca publique o `.env`. Ele já está no `.gitignore`.
+>  Nunca publique o `.env`. Ele já está no `.gitignore`.
 
 Execute o app:
 
@@ -110,7 +110,7 @@ Abra `http://localhost:8501`. Na primeira execução, o modelo de embeddings é 
    ```
 4. Escolha Python 3.11 ou 3.12 e clique em **Deploy**.
 
-## 🗂️ Estrutura do projeto
+##  Estrutura do projeto
 
 ```
 chatbot-mei/
@@ -126,7 +126,7 @@ chatbot-mei/
 ```
 
 
-## ⚠️ Aviso legal
+##  Aviso legal
 
 As respostas têm caráter **informativo** e dependem dos documentos carregados. Elas não substituem orientação contábil ou jurídica. Confirme sempre nos portais oficiais:
 
