@@ -132,6 +132,6 @@ As respostas têm caráter **informativo** e dependem dos documentos carregados.
 - [Portal do Empreendedor](https://www.gov.br/empresas-e-negocios/pt-br/empreendedor)
 - [Receita Federal](https://www.gov.br/receitafederal/pt-br)
 
-## 👤 Autor
+##  Autor
 
 Feito por **[Luiz Ogata](https://github.com/LuizOgata)**.
