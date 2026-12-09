@@ -5,7 +5,6 @@
 **Assistente virtual com IA que responde dúvidas sobre MEI e Receita Federal com base em documentos oficiais.**
 
 </div>
-
 ---
 ##  Sobre o projeto
 
