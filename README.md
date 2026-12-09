@@ -53,7 +53,7 @@ Pergunta ──► busca dos 5 trechos mais relevantes ┘
 4. **Geração:** o modelo responde seguindo regras que o obrigam a usar só o contexto.
 5. **Fontes:** os arquivos e as páginas usados aparecem junto com a resposta.
 
-## 📚 Base de conhecimento
+##  Base de conhecimento
 
 Os PDFs ficam na mesma pasta do `app.py`:
 
